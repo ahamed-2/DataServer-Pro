@@ -37,7 +37,7 @@ jobs:
           cache-dependency-path: netstack/go.sum
 
       - name: Set up Android SDK + NDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Install SDK platform, build tools and NDK
         run: |
