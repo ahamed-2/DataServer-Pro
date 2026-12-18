@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- VPN consent + per-app rules are device-specific: never back them up. -->
+    <exclude domain="file" path="datastore/" />
+    <exclude domain="database" path="data_saver_pro.db" />
+</full-backup-content>

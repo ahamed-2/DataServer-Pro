@@ -1,0 +1,18 @@
+Data Saver Pro
+Copyright 2026 The Data Saver Pro Authors
+
+This product is a rebranded derivative of NetValve
+(https://github.com/NetValve/NetValve), Copyright 2026 The NetValve Authors.
+The original work and this derivative are both licensed under the Apache
+License, Version 2.0. See the LICENSE file in this repository.
+
+Changes made in this derivative include: package/application-id migration to
+com.datasaverpro.app, the "Data Saver Pro" brand and AMOLED Liquid Glass UI,
+new launcher icon and splash screen, daily data-usage history, per-app daily
+quotas with alerts, a data-saver background policy, configuration backup and
+restore, and CI packaging. The original VPN packet engine (gVisor netstack
+bridge) and Apache-2.0 licensing are preserved.
+
+Third-party components (Kotlin, AndroidX/Jetpack Compose, Hilt/Dagger, Kotlin
+Coroutines/Serialization, gVisor, gomobile) remain under their respective
+open-source licenses.

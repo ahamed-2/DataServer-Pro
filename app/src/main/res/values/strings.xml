@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data Saver Pro</string>
+
+    <!-- Tunnel channel -->
+    <string name="vpn_channel_name">Data protection</string>
+    <string name="vpn_channel_desc">Ongoing tunnel status, live throughput and quick controls.</string>
+    <string name="vpn_notification_title">Data Saver Pro is protecting you</string>
+    <string name="vpn_notification_text">%1$d apps controlled · %2$s down · %3$s up</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_pause_all">Pause</string>
+    <string name="action_resume_all">Resume</string>
+
+    <!-- Data / quota alerts -->
+    <string name="quota_channel_name">Data limit alerts</string>
+    <string name="quota_channel_desc">Warnings before an app reaches its daily data limit.</string>
+    <string name="quota_notification_title">Data limit reached</string>
+    <string name="quota_warning_title">Approaching data limit</string>
+</resources>

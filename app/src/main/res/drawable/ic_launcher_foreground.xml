@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Neon glass shield. -->
+    <path android:pathData="M54,19 L83,30.5 V53 C83,70.5 70.5,83.5 54,90 C37.5,83.5 25,70.5 25,53 V30.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="32"
+                android:startY="24"
+                android:endX="76"
+                android:endY="86"
+                android:startColor="#FFC6FFB8"
+                android:centerColor="#FF39FF14"
+                android:endColor="#FF00A82D" />
+        </aapt:attr>
+    </path>
+
+    <!-- Inner lens edge for the liquid-glass look. -->
+    <path
+        android:pathData="M54,25 L77.5,34.5 V53 C77.5,67.5 67.5,78.5 54,84.5 C40.5,78.5 30.5,67.5 30.5,53 V34.5 Z"
+        android:fillColor="#1F39FF14"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1.4" />
+
+    <!-- Downward data chevrons: save data + protected tunnel. -->
+    <path
+        android:pathData="M42,43 L54,55 L66,43"
+        android:strokeColor="#F2FFFFFF"
+        android:strokeWidth="5.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M42,57 L54,69 L66,57"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="5.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
