@@ -2,6 +2,10 @@ module com.datasaverpro.app/bridge
 
 go 1.25.0
 
+// gomobile bind requires golang.org/x/mobile to remain in the module graph.
+// The gobind tool directive keeps it across `go mod tidy`.
+tool golang.org/x/mobile/cmd/gobind
+
 require github.com/sagernet/gvisor v0.0.0-20250811.0-sing-box-mod.1
 
 require (

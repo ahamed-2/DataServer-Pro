@@ -36,15 +36,23 @@ command -v go >/dev/null || { echo "Go not found. Install Go (GOTOOLCHAIN=auto w
 export GOTOOLCHAIN="${GOTOOLCHAIN:-auto}"
 go version
 
+# Pin the x/mobile tools to the same Go 1.25-compatible revision recorded in
+# go.mod. (x/mobile@latest as of Dec 2026 requires Go >= 1.26, and gomobile now
+# refuses to bind unless x/mobile stays in the module dependency graph.)
+X_MOBILE_REV="${X_MOBILE_REV:-v0.0.0-20260709172247-6129f5bee9d5}"
+
 echo "==> Resolve modules"
+# Records the `tool golang.org/x/mobile/cmd/gobind` directive so `go mod tidy`
+# keeps x/mobile in the graph (required by gomobile bind).
+go get -tool golang.org/x/mobile/cmd/gobind@"${X_MOBILE_REV}"
 go mod tidy
 
 echo "==> Compile check (host arch, no cgo) before binding"
 GOFLAGS=-mod=mod go build ./...
 
-echo "==> Install gomobile + gobind"
-go install golang.org/x/mobile/cmd/gomobile@latest
-go install golang.org/x/mobile/cmd/gobind@latest
+echo "==> Install gomobile + gobind (${X_MOBILE_REV})"
+go install golang.org/x/mobile/cmd/gomobile@"${X_MOBILE_REV}"
+go install golang.org/x/mobile/cmd/gobind@"${X_MOBILE_REV}"
 export PATH="$(go env GOPATH)/bin:$PATH"
 
 case "$TARGETS" in
